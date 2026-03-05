@@ -1,0 +1,10 @@
+
+{
+"name": "Retro Emulator Ultimate V4",
+"short_name": "RetroEmu",
+"start_url": "index.html",
+"display": "standalone",
+"background_color": "#000000",
+"theme_color": "#22c55e",
+"icons": []
+}
